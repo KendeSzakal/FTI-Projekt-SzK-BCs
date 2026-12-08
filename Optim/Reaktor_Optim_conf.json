@@ -1,0 +1,41 @@
+{
+  "max iteraciok": 500,
+  "relativ tolerancia": 1e-06,
+  "absz tolerancia [m3/h, Pa]": 1e-09,
+  "Reaktor felbontas RES": 200,
+  "Fteljes tipp [kg/h]": null,
+
+  "friss EDC [EUR/kg]": 0.1386,
+  "reaktor fűtőgáz [EUR/GJ]": 28.41,
+  "kiforraló gőzára [EUR/GJ]": 34.0,
+  "kondenzátor hűtési díja [EUR/GJ]": 3.33,
+
+  "P [Pa]": 2000000.0,
+  "reakciok": [
+    {
+      "Sema": "r1: A -> B + C",
+      "A [1/s]": 3078640,
+      "Ea [J/mol]": 105830
+    },
+    {
+      "Sema": "r2: A -> D + E",
+      "A [1/s]": 10938,
+      "Ea [J/mol]": 105870
+    }
+  ],
+
+  "D [kg/h]": 6237.5,
+  "xD [tömegtört]": 0.9998,
+  "p [Pa]": 574471.0,
+  "q": 1.0,
+  "RM": 1.3,
+  "kolonna pontos": true,
+
+  "search": {
+    "start_count": 6,
+    "population_factor": 8,
+    "max_generations": 200,
+    "relative_tolerance": 1e-06,
+    "seed": null
+  }
+}

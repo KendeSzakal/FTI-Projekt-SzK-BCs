@@ -1,0 +1,156 @@
+{
+  "converged": true,
+  "feasible": false,
+  "iterations": 215,
+  "status": "off_spec",
+  "error": "Distillate does not meet the required purity at recycle convergence.",
+  "product": {
+    "flow_kmol_h": 89.768501,
+    "mole_fractions": {
+      "EDC": 0.0009243424009778289,
+      "VCM": 0.9990756575990222
+    },
+    "component_flows_kmol_h": {
+      "EDC": 0.08297683174652064,
+      "VCM": 89.68552416825348
+    },
+    "flow_kg_h": 5613.37719376031
+  },
+  "byproduct_and_waste_streams": {
+    "HCl": {
+      "flow_kmol_h": 99.44969419292299,
+      "mole_fractions": {
+        "HCl": 1.0
+      },
+      "component_flows_kmol_h": {
+        "HCl": 99.44969419292299
+      },
+      "flow_kg_h": 3626.0352999681654
+    },
+    "ethylene": {
+      "flow_kmol_h": 0.35091205324505886,
+      "mole_fractions": {
+        "ethylene": 1.0
+      },
+      "component_flows_kmol_h": {
+        "ethylene": 0.35091205324505886
+      },
+      "flow_kg_h": 9.844206012094286
+    },
+    "Cl2": {
+      "flow_kmol_h": 0.35091205324505886,
+      "mole_fractions": {
+        "Cl2": 1.0
+      },
+      "component_flows_kmol_h": {
+        "Cl2": 0.35091205324505886
+      },
+      "flow_kg_h": 24.88177004739414
+    },
+    "purge": {
+      "flow_kmol_h": 10.028239948495195,
+      "mole_fractions": {
+        "EDC": 0.026361327281824054,
+        "VCM": 0.973638672718176
+      },
+      "component_flows_kmol_h": {
+        "EDC": 0.2643577153429442,
+        "VCM": 9.76388223315225
+      },
+      "flow_kg_h": 636.3836869601716
+    }
+  },
+  "fresh_feed": {
+    "flow_kmol_h": 100.1479544188004,
+    "mole_fractions": {
+      "EDC": 1.0
+    },
+    "component_flows_kmol_h": {
+      "EDC": 100.1479544188004
+    },
+    "flow_kg_h": 9910.541421330068
+  },
+  "reactor_volume_m3": 18.513116884457247,
+  "theoretical_stages": 1,
+  "theoretical_trays": 0,
+  "real_trays": 0,
+  "feed_stage": 1,
+  "reflux_ratio": 0.0,
+  "heating_duty_kW": 523.97228,
+  "reactor_heating_duty_kW": 1677.195733245492,
+  "total_heating_duty_kW": 2201.168013245492,
+  "cooling_duty_kW": 523.97228,
+  "operating_cost_breakdown_EUR_per_year": {
+    "fresh_feed": 10988808.327970779,
+    "reactor_heating": 1372294.9665073275,
+    "reboiler_heating": 513073.656576,
+    "condenser_cooling": 50251.03754111999,
+    "total": 12924427.988595227
+  },
+  "cost_EUR_per_year": 12924427.988595227,
+  "constraints_met": {
+    "product_purity": false,
+    "nominal_capacity": false,
+    "mass_balance": true
+  },
+  "constraint_margins": {
+    "product_purity": -0.0012628100000000586,
+    "mass_balance": 0.9998056152422519
+  },
+  "mass_balance": {
+    "inlet_kg_h": 9910.541421330068,
+    "outlet_kg_h": 9910.522156748135,
+    "residual_kg_h": 0.01926458193338476,
+    "relative_error": 1.9438475774817267e-06,
+    "tolerance": 0.01
+  },
+  "intermediate_streams": {
+    "reactor_inlet": {
+      "partial_pressures_Pa": {
+        "EDC": 676327.410347375,
+        "VCM": 1323672.5896526251,
+        "HCl": 0.0,
+        "ethylene": 0.0,
+        "Cl2": 0.0
+      },
+      "volumetric_flow_m3_h": 910.1392310743355
+    },
+    "reactor_outlet": {
+      "component_flows_kmol_h": {
+        "EDC": 5.951114375234753,
+        "VCM": 306.4214077651136,
+        "HCl": 99.44969419292299,
+        "ethylene": 0.35091205324505886,
+        "Cl2": 0.35091205324505886
+      },
+      "edc_conversion": 0.9437256,
+      "vcm_selectivity_mol_per_mol": 0.99648387
+    },
+    "column_feed": {
+      "zF": 0.9809486624032798,
+      "flow_kg_h": 19739.64146996292
+    },
+    "column_bottoms": {
+      "flow_kmol_h": 222.60402,
+      "mole_fractions": {
+        "EDC": 0.026361327281824054,
+        "VCM": 0.973638672718176
+      },
+      "component_flows_kmol_h": {
+        "EDC": 5.868137425469707,
+        "VCM": 216.73588257453028
+      },
+      "flow_kg_h": 14126.26420063005
+    },
+    "recycle_outlet": {
+      "partial_pressures_Pa": {
+        "EDC": 676326.8819877107,
+        "VCM": 1323673.1180122893,
+        "HCl": 0.0,
+        "ethylene": 0.0,
+        "Cl2": 0.0
+      },
+      "volumetric_flow_m3_h": 910.1400926429591
+    }
+  }
+}

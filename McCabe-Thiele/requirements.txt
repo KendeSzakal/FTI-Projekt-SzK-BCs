@@ -1,0 +1,5 @@
+# A belső UNIFAC VLE-számítás függőségei.
+thermo>=0.6.0,<0.7
+scipy>=1.10
+# Választható ábrázolás.
+matplotlib>=3.7

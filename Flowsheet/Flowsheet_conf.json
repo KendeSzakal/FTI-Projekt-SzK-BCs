@@ -1,0 +1,42 @@
+{
+  "file": true,
+  "standard out": false,
+  "max iteraciok": 500,
+  "relativ tolerancia": 1e-06,
+  "xDReq [tömegtört]": 0.9998,
+  "absz tolerancia [m3/h, Pa]": 1e-09,
+  "Reaktor felbontas RES": 200,
+  "Fteljes tipp [kg/h]": null,
+
+  "recirk arany [tömegtört]": 0.9549503196371063,
+  "Fmakeup [kg/h]": 9910.541421330068,
+
+  "friss EDC [EUR/kg]": 0.1386,
+  "reaktor fűtőgáz [EUR/GJ]": 28.41,
+  "kiforraló gőzára [EUR/GJ]": 34.0,
+  "kondenzátor hűtési díja [EUR/GJ]": 3.33,
+
+  "T [K]": 700.1117681068492,
+  "Vrea [m3]": 18.513116884457247,
+  "P [Pa]": 2000000.0,
+  "reakciok": [
+    {
+      "Sema": "r1: A -> B + C",
+      "A [1/s]": 3078640,
+      "Ea [J/mol]": 105830
+    },
+    {
+      "Sema": "r2: A -> D + E",
+      "A [1/s]": 10938,
+      "Ea [J/mol]": 105870
+    }
+  ],
+
+  "kolonna pontos": true,
+  "p [Pa]": 574471.0,
+  "q": 1.0,
+  "Elmfokozat": 1,
+  "Betap": 1,
+  "R": 0.0,
+  "Qreb [kW]": 582.1914198340577
+}

@@ -1,0 +1,106 @@
+{
+  "search": {
+    "start_count": 6,
+    "population_factor": 8,
+    "max_generations": 100,
+    "relative_tolerance": 1e-06,
+    "seed": 276928661
+  },
+  "kolonna pontos": true,
+  "starts_completed": 6,
+  "starts_total": 6,
+  "starts_agree": false,
+  "flowsheet_inputs": {
+    "max iteraciok": 300,
+    "relativ tolerancia": 1e-06,
+    "absz tolerancia [m3/h, Pa]": 1e-09,
+    "Reaktor felbontas RES": 200,
+    "Fteljes tipp [kg/h]": null,
+    "friss EDC [EUR/kg]": 0.1386,
+    "reaktor fűtőgáz [EUR/GJ]": 28.41,
+    "kiforraló gőzára [EUR/GJ]": 34.0,
+    "kondenzátor hűtési díja [EUR/GJ]": 3.33,
+    "P [Pa]": 2000000.0,
+    "reakciok": [
+      {
+        "Sema": "r1: A -> B + C",
+        "A [1/s]": 3078640,
+        "Ea [J/mol]": 105830
+      },
+      {
+        "Sema": "r2: A -> D + E",
+        "A [1/s]": 10938,
+        "Ea [J/mol]": 105870
+      }
+    ],
+    "p [Pa]": 574471.0,
+    "q": 1.0,
+    "RM": 1.3,
+    "DReq [kg/h]": 6237.5,
+    "xDReq [tömegtört]": 0.9998,
+    "kolonna pontos": false,
+    "file": false,
+    "T [K]": 700.128722898764,
+    "Vrea [m3]": 18.505187248995526,
+    "Fmakeup [kg/h]": 9910.548706118547,
+    "recirk arany [tömegtört]": 0.9178192823050146
+  },
+  "column_feed": {
+    "zF": 0.9998736641284933,
+    "flow_kg_h": 6237.576452123423
+  },
+  "reactor_bounds": {
+    "T [K]": [
+      700,
+      800
+    ],
+    "Vrea [m3]": [
+      0.08,
+      470
+    ],
+    "Fmakeup [kg/h]": [
+      9875,
+      36600
+    ],
+    "recirk arany [tömegtört]": [
+      0.5,
+      1.0
+    ]
+  },
+  "reactor_objective": {
+    "field": "cost_EUR_per_year",
+    "direction": "min",
+    "EUR_per_year": 12991631.51997421
+  },
+  "column_design": {
+    "pressure_Pa": 574471.0,
+    "q": 1.0,
+    "reflux_multiplier": 1.3,
+    "minimum_reflux_ratio": 0.0,
+    "reflux_ratio": 0.0,
+    "theoretical_stages": 1,
+    "feed_stage": 1,
+    "duties": {
+      "condenser_duty_kW": 582.1914201147365,
+      "reboiler_duty_kW": 582.1607254161545,
+      "reboiler_y1": 0.9999527704921956,
+      "condenser_deltaH_vap_kJ_per_mol": 21.001768482867966,
+      "reboiler_deltaH_vap_kJ_per_mol": 21.00066121310926
+    }
+  },
+  "operating_cost_breakdown_EUR_per_year": {
+    "fresh_feed": 10988816.405344246,
+    "reactor_heating": 1376898.791588025,
+    "reboiler_heating": 570081.8372200893,
+    "condenser_cooling": 55834.485821849914,
+    "total": 12991631.51997421
+  },
+  "column_rating": {
+    "status": "ok",
+    "duties": {
+      "condenser_duty_kW": 582.1914187296663,
+      "reboiler_duty_kW": 582.1914187296663
+    },
+    "distillate_VCM_mass_fraction": 0.9998000452357502
+  }
+}

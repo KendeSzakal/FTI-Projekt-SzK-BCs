@@ -1,0 +1,17 @@
+{
+  "zF [móltört]": 0.36,
+  "zFtomegtort [tömegtört]": null,
+  "xD [móltört]": null,
+  "xDtomegtort [tömegtört]": 0.9998,
+  "xW [móltört]": null,
+  "xWtomegtort [tömegtört]": 0.0002,
+  "p [Pa]": 101325.0,
+  "q": 1.0,
+  "R": 0.08,
+  "F [kmol/h]": null,
+  "F [kg/h]": 25000,
+  "N_max": 100,
+  "eredmeny_fajl": "results/run.csv",
+  "abra_fajl": "results/run_plot.png",
+  "abra_megjelenitese": true
+}

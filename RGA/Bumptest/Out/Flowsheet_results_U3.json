@@ -1,0 +1,100 @@
+{
+  "converged": false,
+  "feasible": false,
+  "iterations": 169,
+  "status": "model_error",
+  "error": "Error: Qreb [kW] must be between 0 and 582.1856 kW to leave positive distillate, bottoms, and stripping vapor flows.",
+  "product": null,
+  "byproduct_and_waste_streams": {
+    "HCl": {
+      "flow_kmol_h": 99.78575796368568,
+      "mole_fractions": {
+        "HCl": 1.0
+      },
+      "component_flows_kmol_h": {
+        "HCl": 99.78575796368568
+      },
+      "flow_kg_h": 3638.2885211139437
+    },
+    "ethylene": {
+      "flow_kmol_h": 0.35210133085443496,
+      "mole_fractions": {
+        "ethylene": 1.0
+      },
+      "component_flows_kmol_h": {
+        "ethylene": 0.35210133085443496
+      },
+      "flow_kg_h": 9.877569054725635
+    },
+    "Cl2": {
+      "flow_kmol_h": 0.35210133085443496,
+      "mole_fractions": {
+        "Cl2": 1.0
+      },
+      "component_flows_kmol_h": {
+        "Cl2": 0.35210133085443496
+      },
+      "flow_kg_h": 24.966096965564564
+    },
+    "purge": null
+  },
+  "fresh_feed": {
+    "flow_kmol_h": 100.1479544188004,
+    "mole_fractions": {
+      "EDC": 1.0
+    },
+    "component_flows_kmol_h": {
+      "EDC": 100.1479544188004
+    },
+    "flow_kg_h": 9910.541421330068
+  },
+  "reactor_volume_m3": 18.513116884457247,
+  "theoretical_stages": 1,
+  "theoretical_trays": 0,
+  "real_trays": 0,
+  "feed_stage": 1,
+  "reflux_ratio": 0.0,
+  "heating_duty_kW": null,
+  "reactor_heating_duty_kW": null,
+  "total_heating_duty_kW": null,
+  "cooling_duty_kW": null,
+  "operating_cost_breakdown_EUR_per_year": null,
+  "cost_EUR_per_year": null,
+  "constraints_met": {
+    "product_purity": false,
+    "nominal_capacity": false,
+    "mass_balance": false
+  },
+  "constraint_margins": {
+    "product_purity": null,
+    "mass_balance": null
+  },
+  "mass_balance": null,
+  "intermediate_streams": {
+    "reactor_inlet": {
+      "partial_pressures_Pa": {
+        "EDC": 1999986.838984163,
+        "VCM": 13.16101583710304,
+        "HCl": 0.0,
+        "ethylene": 0.0,
+        "Cl2": 0.0
+      },
+      "volumetric_flow_m3_h": 291.8853048900302
+    },
+    "reactor_outlet": {
+      "component_flows_kmol_h": {
+        "EDC": 0.010096683390483356,
+        "VCM": 99.78641762447474,
+        "HCl": 99.78575796368568,
+        "ethylene": 0.35210133085443496,
+        "Cl2": 0.35210133085443496
+      },
+      "edc_conversion": 0.99989918,
+      "vcm_selectivity_mol_per_mol": 0.99648383
+    },
+    "column_feed": {
+      "zF": 0.9998988272941143,
+      "flow_kg_h": 6237.450686386062
+    }
+  }
+}
